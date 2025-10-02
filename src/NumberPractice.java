@@ -21,5 +21,24 @@ public class NumberPractice {
      * 7 / 3 = 2 when performing int division
      */
 
+     float neg = -7;
+     System.out.println(neg);
+     int num = 8;
+     System.out.println(num);
+     System.out.println(num / 3 % 3);
+
+     int even = 10;
+     if (even % 2 == 0){
+      System.out.println("This number is even: " + even);
+     };
+
+     int n = 5;
+     if (n % 2 == 0){
+      System.out.println("This number is even: " + n);
+     }else{
+      System.out.println("This number is odd: " + n);
+     };
+
+     System.out.println(n / 2);
   }
 }
